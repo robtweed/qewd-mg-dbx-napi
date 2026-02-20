@@ -1,6 +1,6 @@
 {
   "name": "qewd-mg-dbx-napi",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Normalises mg-dbx-napi to behave like cache.node or NodeM",
   "main": "index.js",
   "scripts": {
@@ -13,6 +13,7 @@
   "author": "Rob Tweed, MGateway Ltd",
   "license": "Apache-2.0",
   "dependencies": {
+    "mg-dbx-napi": ""
   },
   "bugs": {
     "url": "https://github.com/robtweed/qewd-mg-dbx-napi/issues"
