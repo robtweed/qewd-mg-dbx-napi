@@ -1,6 +1,6 @@
 {
   "name": "qewd-mg-dbx-napi",
-  "version": "0.1.2",
+  "version": "0.2.1",
   "description": "Normalises mg-dbx-napi to behave like cache.node or NodeM",
   "main": "index.js",
   "scripts": {

@@ -29,4 +29,4 @@
 
 'use strict';
 
-module.exports = require('./lib/qewd-mg-dbx-napi');
+module.exports = require('./src/qewd-mg-dbx-napi');
